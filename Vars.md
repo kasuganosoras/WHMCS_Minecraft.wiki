@@ -1,3 +1,3 @@
 可用变量列表：
 - `{serviceId}` 服务 ID
-- `{playerName}` 客户自定义配置的 playerName 字段
+- `{游戏名字}` 客户自定义的游戏名字
